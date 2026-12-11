@@ -1,4 +1,4 @@
-# 翻墙2026 - 12月4日22.7M/S|免费SSR节点/Shadowrocket节点/Singbox节点/Clash节点/V2ray节点节点推荐，V2rayC梯子购买推荐  更新时间 2026-12-04 10:08:56
+# 翻墙2026 - 12月11日21.3M/S|免费Clash节点/Shadowrocket节点/V2ray节点/Singbox节点/SSR节点节点推荐，V2rayC梯子购买推荐  更新时间 2026-12-11 10:07:13
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://fanqiang2025.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://fanqiang2025.github.io/uploads/2026/12/0-20261204.yaml
-- https://fanqiang2025.github.io/uploads/2026/12/1-20261204.yaml
-- https://fanqiang2025.github.io/uploads/2026/12/2-20261204.yaml
-- https://fanqiang2025.github.io/uploads/2026/12/3-20261204.yaml
-- https://fanqiang2025.github.io/uploads/2026/12/4-20261204.yaml
+- https://fanqiang2025.github.io/uploads/2026/12/0-20261211.yaml
+- https://fanqiang2025.github.io/uploads/2026/12/1-20261211.yaml
+- https://fanqiang2025.github.io/uploads/2026/12/2-20261211.yaml
+- https://fanqiang2025.github.io/uploads/2026/12/3-20261211.yaml
+- https://fanqiang2025.github.io/uploads/2026/12/4-20261211.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://fanqiang2025.github.io/uploads/2026/12/0-20261204.txt
-- https://fanqiang2025.github.io/uploads/2026/12/1-20261204.txt
-- https://fanqiang2025.github.io/uploads/2026/12/2-20261204.txt
-- https://fanqiang2025.github.io/uploads/2026/12/3-20261204.txt
-- https://fanqiang2025.github.io/uploads/2026/12/4-20261204.txt
+- https://fanqiang2025.github.io/uploads/2026/12/0-20261211.txt
+- https://fanqiang2025.github.io/uploads/2026/12/1-20261211.txt
+- https://fanqiang2025.github.io/uploads/2026/12/2-20261211.txt
+- https://fanqiang2025.github.io/uploads/2026/12/3-20261211.txt
+- https://fanqiang2025.github.io/uploads/2026/12/4-20261211.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://fanqiang2025.github.io/uploads/2026/12/20261204.json
+- https://fanqiang2025.github.io/uploads/2026/12/20261211.json
 
 ## 更多Clash节点订阅 ：
 
